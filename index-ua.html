@@ -262,6 +262,24 @@
     .matrix-grid-3, .matrix-grid-2{ grid-template-columns:1fr; }
   }
 
+  .tiers.tiers-2{ grid-template-columns:repeat(2, 1fr); }
+  .books-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; margin-top:28px; }
+  .book-card{
+    background:var(--bg); border:1px solid var(--line); border-radius:8px;
+    padding:30px 22px; display:flex; flex-direction:column; text-align:center;
+  }
+  .book-card .cover{ width:210px; height:315px; margin:0 auto 24px; border-radius:4px; overflow:hidden; box-shadow:0 24px 50px -20px rgba(150,105,42,0.45); }
+  .book-card .cover img, .book-card .cover svg{ width:100%; height:100%; object-fit:cover; display:block; }
+  .book-card h3{ font-family:'Cormorant Garamond', serif; font-weight:600; font-size:1.5rem; line-height:1.25; margin:0 0 10px; color:var(--ink); }
+  .book-card p{ font-size:0.92rem; color:var(--muted); margin:0 0 18px; flex-grow:1; }
+  .book-card .price{ font-size:2.2rem; line-height:1.2; }
+  .book-card .price-note{ margin-bottom:20px; }
+  .book-btns{ display:flex; flex-direction:column; gap:10px; }
+  .book-btns a, .book-btns .btn-soon{ padding:14px 16px; font-size:0.95rem; text-align:center; }
+  .btn-soon{ border:1px dashed var(--line); border-radius:3px; color:var(--muted); }
+  @media (max-width: 720px){ .tiers.tiers-2{ grid-template-columns:1fr; } }
+  @media (max-width: 860px){ .books-grid{ grid-template-columns:1fr; } }
+
 </style>
 </head>
 <body>
@@ -329,7 +347,7 @@
     <p style="color:var(--muted); font-size:1rem; max-width:680px; margin:0 0 12px;">«Карміон» об'єднує класичну, піфагорійську і ведичну нумерологію, а також нумерологію Таро — в єдину матрицю з 22 кармічних енергій. Мета системи — не описати характер, а дати інструмент: показати, в чому людина зараз проживає свою енергію в мінус, і куди її спрямувати, щоб життя почало налагоджуватися.</p>
 
     <div class="system-anatomy">
-      <img src="karmion-anatomy.jpg" alt="Анатомія зірки «Карміон»">
+      <img src="karmion-star.jpg" alt="Анатомія зірки «Карміон»">
     </div>
     <div class="grid3col" style="margin-top:24px;">
       <div class="digit-card"><h3>Родове завдання</h3><p>За місяцем народження — кармічна програма, успадкована від роду.</p></div>
@@ -390,7 +408,7 @@
       </p>
     </div>
     <div class="pr-price-row">
-      <div class="tier-price"><span class="price-strike">1 500 грн</span> 900 грн — акція до кінця року</div>
+      <div class="tier-price">1 500 грн</div>
     </div>
     <div class="btn-row" style="max-width:420px;">
       <a class="btn-primary" href="https://wa.me/380638048904?text=Добрий%20день!%20Хочу%20замовити%20особистий%20розбір" target="_blank" rel="noopener">WhatsApp</a>
@@ -421,9 +439,9 @@
 <section id="levels">
   <div class="wrap">
     <div class="eyebrow">Формати участі</div>
-    <h2 class="serif">Три рівні знайомства з «Карміон»</h2>
+    <h2 class="serif">Два рівні знайомства з «Карміон»</h2>
     <p style="color:var(--muted); font-size:1rem; max-width:640px; margin:0 0 32px;">Від першого знайомства до повного володіння методикою — обирайте, наскільки глибоко хочете зануритися.</p>
-    <div class="tiers">
+    <div class="tiers tiers-2">
       <div class="tier-card">
         <div class="tier-num">01</div>
         <h3>Семінар «Карміон»</h3>
@@ -438,20 +456,10 @@
         <div class="tier-num">02</div>
         <h3>Курс + Калькулятор</h3>
         <p class="tier-desc">Повне навчання методиці — розшифровка кожного числа, зв'язки, прогностика — плюс особистий доступ до калькулятора зірки.</p>
-        <div class="tier-price">10 000 грн</div>
+        <div class="tier-price"><span class="price-strike">10 000 грн</span> 6 000 грн</div>
         <div class="btn-row">
           <a class="btn-primary" href="https://wa.me/380638048904?text=Добрий%20день!%20Хочу%20курс%20%2B%20калькулятор%20«Карміон»" target="_blank" rel="noopener">WhatsApp</a>
           <a class="btn-primary" href="https://t.me/Tasya_tsvir?text=Добрий%20день!%20Хочу%20курс%20%2B%20калькулятор%20«Карміон»" target="_blank" rel="noopener">Telegram</a>
-        </div>
-      </div>
-      <div class="tier-card">
-        <div class="tier-num">03</div>
-        <h3>Курс + Калькулятор + Книга</h3>
-        <p class="tier-desc">Все з другого рівня плюс друкована книга «Атоми Душі» з доставкою — для тих, хто хоче мати методику і на папері.</p>
-        <div class="tier-price">12 000 грн</div>
-        <div class="btn-row">
-          <a class="btn-outline" href="https://wa.me/380638048904?text=Добрий%20день!%20Хочу%20курс%20%2B%20калькулятор%20%2B%20книгу%20«Атоми%20Душі»" target="_blank" rel="noopener">WhatsApp</a>
-          <a class="btn-outline" href="https://t.me/Tasya_tsvir?text=Добрий%20день!%20Хочу%20курс%20%2B%20калькулятор%20%2B%20книгу%20«Атоми%20Душі»" target="_blank" rel="noopener">Telegram</a>
         </div>
       </div>
     </div>
@@ -561,18 +569,47 @@
 
 <section id="book-product">
   <div class="wrap">
-    <div class="book-layout">
-      <div class="book-cover-wrap">
-        <img src="book-cover-front.jpg" alt="Обкладинка книги «Атоми Душі»">
-      </div>
-      <div class="book-copy">
-        <div class="eyebrow">Авторська книга</div>
-        <h2 class="serif">Приборкайте свою карму</h2>
-        <p>Прийнято вважати карму караючою — але вона справедлива і щедро винагороджує тих, хто дотримується її правил. Книга простою мовою пояснює, як читати родову лінію, місяць втілення, кармічні індикатори минулих життів і відплату карми за роками — на прикладах і з формулами розрахунку.</p>
-        <div class="price-row">
-          <div class="price-note">Друковане видання, з доставкою поштою</div>
+    <div class="eyebrow">Авторські книги</div>
+    <h2 class="serif">Книги з кармічної нумерології</h2>
+    <div class="books-grid">
+      <div class="book-card">
+        <div class="cover">
+          <img src="book-cover-atomy-ua.jpg" alt="Обкладинка книги «Атоми Душі»">
         </div>
-        <a class="btn-primary" href="#levels">Входить до 3-го рівня навчання</a>
+        <h3>Атоми Душі</h3>
+        <p>Прийнято вважати карму караючою — але вона справедлива і щедро винагороджує тих, хто дотримується її правил. Книга простою мовою пояснює, як читати родову лінію, місяць втілення, кармічні індикатори минулих життів і відплату карми за роками — на прикладах і з формулами розрахунку.</p>
+        <div class="price">800 грн</div>
+        <div class="price-note">Друковане видання, з доставкою поштою</div>
+        <div class="book-btns">
+          <a class="btn-primary" href="https://t.me/Tasya_tsvir?text=Добрий%20день!%20Хочу%20купити%20книгу%20«Атоми%20Душі»" target="_blank" rel="noopener">Купити через Telegram</a>
+          <span class="btn-soon" data-prom="atomy" data-label="Купити зараз">Незабаром на Prom.ua</span>
+        </div>
+      </div>
+      <div class="book-card">
+        <div class="cover">
+          <img src="book-cover-zvezda-ua.jpg" alt="Нумерологія. Система «Зірка Карміон»">
+        </div>
+        <h3>Нумерологія. Система «Зірка Карміон»</h3>
+        <p>У центрі системи три кармічні показники: місяць втілення, помилка і жаль минулого втілення. Навколо них шість Променів. Усі числа рахуються за датою народження і складаються в одну схему, Зірку Карміон. Для кожного числа — сильна сторона, пастка і конкретні кроки, як повернутися в плюс.</p>
+        <div class="price">1 500 грн</div>
+        <div class="price-note">Друковане видання, з доставкою поштою</div>
+        <div class="book-btns">
+          <a class="btn-primary" href="https://t.me/Tasya_tsvir?text=Добрий%20день!%20Хочу%20купити%20книгу%20«Нумерологія.%20Система%20Зірка%20Карміон»" target="_blank" rel="noopener">Купити через Telegram</a>
+          <span class="btn-soon" data-prom="zvezda" data-label="Купити зараз">Незабаром на Prom.ua</span>
+        </div>
+      </div>
+      <div class="book-card">
+        <div class="cover">
+          <img src="book-cover-prognostika-ua.jpg" alt="Нумерологія. Прогностика">
+        </div>
+        <h3>Нумерологія. Прогностика</h3>
+        <p>Коли починати нове, а коли берегти сили? Книга допоможе скласти власний прогноз чотирма способами: графік життєвої енергії, переломні роки, особистий рік і місяць, метод «Місяця і Сонця». Потрібні лише дата народження, калькулятор і зошит. Кожен розрахунок пояснено крок за кроком і показано на прикладах.</p>
+        <div class="price">600 грн</div>
+        <div class="price-note">Друковане видання, з доставкою поштою</div>
+        <div class="book-btns">
+          <a class="btn-primary" href="https://t.me/Tasya_tsvir?text=Добрий%20день!%20Хочу%20купити%20книгу%20«Нумерологія.%20Прогностика»" target="_blank" rel="noopener">Купити через Telegram</a>
+          <span class="btn-soon" data-prom="prognostika" data-label="Купити зараз">Незабаром на Prom.ua</span>
+        </div>
       </div>
     </div>
   </div>
@@ -587,5 +624,6 @@
   <a class="floating-btn calc" href="calculator-overview.html">🔮 Калькулятор зірки</a>
 </div>
 
+<script src="book-links.js"></script>
 </body>
 </html>
