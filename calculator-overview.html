@@ -76,9 +76,13 @@
   a.back-link{ display:inline-block; margin-top:8px; font-size:0.85rem; color:var(--gold-deep); text-decoration:underline; }
 
   footer{ text-align:center; padding:40px 0; color:var(--muted); font-size:0.8rem; }
+  .lang-switch{ position:absolute; top:14px; right:14px; z-index:50; display:flex; gap:2px; padding:4px; border-radius:30px; background:#fff; border:1px solid var(--line); box-shadow:0 8px 20px -10px rgba(150,105,42,0.4); }
+  .lang-switch a{ text-decoration:none; font-size:0.8rem; font-weight:500; color:var(--muted); padding:7px 12px; border-radius:20px; }
+  .lang-switch a.active{ background:var(--gold); color:#fff; }
 </style>
 </head>
 <body>
+<div class="lang-switch"><a href="calculator-overview.html" class="active">RU</a><a href="calculator-overview-ua.html">UA</a><a href="calculator-overview-en.html">EN</a></div>
 
 <header class="hero">
   <div class="wrap">
@@ -124,7 +128,7 @@
       <div>
         <a class="btn-primary" href="https://wa.me/380638048904?text=Здравствуйте!%20Хочу%20получить%20доступ%20к%20калькулятору%20«Кармион»" target="_blank" rel="noopener">WhatsApp</a>
         <a class="btn-primary" href="https://t.me/Tasya_tsvir?text=Здравствуйте!%20Хочу%20получить%20доступ%20к%20калькулятору%20«Кармион»" target="_blank" rel="noopener">Telegram</a>
-        <a class="btn-secondary" href="https://tsvitasya.github.io/karmion-calculator/" target="_blank" rel="noopener">У меня уже есть доступ</a>
+        <a class="btn-secondary" href="https://tsvitasya.github.io/karmion-calculator/?lang=ru" target="_blank" rel="noopener">У меня уже есть доступ</a>
       </div>
       <div class="cta-note">Доступ выдаётся по логину и паролю после оплаты.</div>
       <div><a class="back-link" href="index.html">← Вернуться на главную</a></div>
